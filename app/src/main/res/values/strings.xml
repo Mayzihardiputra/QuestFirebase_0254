@@ -1,3 +1,27 @@
 <resources>
     <string name="app_name">prak14</string>
+    <string name="entry_siswa">Tambah Siswa</string>
+    <string name="back">back</string>
+    <string name="nama">Nama Siswa*</string>
+    <string name="alamat">Alamat Siswa*</string>
+    <string name="telpon">Telpon Siswa*</string>
+    <string name="nama1">Nama Siswa  :</string>
+    <string name="alamat1">Alamat Siswa :</string>
+    <string name="telpon1">Telpon Siswa :</string>
+    <string name="required_field">required_field</string>
+    <string name="btn_submit">Submit</string>
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+    <string name="detail_siswa">Detail Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
+    <string name="retry">Retry</string>
+    <string name="gagal">Gagal Loading</string>
+    <string name="loading">Loading..</string>
+    <string name="attention">Perhatian !</string>
+    <string name="tanya">Apakah yakin akan menghapus ini ?</string>
+    <string name="deskripsi_no_item">
+        Tidak ada data Siswa. Tap + untuk menambah data
+    </string>
 </resources>
